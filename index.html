@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Dating Site - Ιστοσελίδα Γνωριμιών</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main-container">
+        <header>
+            <h1>Ιστοσελίδα Γνωριμιών</h1>
+        </header>
+        <section id="auth-section">
+            <h2>Σύνδεση / Εγγραφή</h2>
+            <input type="text" id="username" placeholder="Όνομα χρήστη">
+            <input type="password" id="password" placeholder="Κωδικός">
+            <button onclick="login()">Σύνδεση</button>
+            <button onclick="register()">Εγγραφή</button>
+            <div id="auth-message"></div>
+        </section>
+        <section id="profiles-section" class="hidden">
+            <h2>Προφίλ Χρηστών</h2>
+            <div id="profiles-list"></div>
+            <button onclick="logout()">Αποσύνδεση</button>
+        </section>
+        <div id="chat-popup" class="hidden">
+            <div id="chat-header">
+                <span id="chat-user"></span>
+                <button onclick="closeChat()">Κλείσιμο</button>
+            </div>
+            <div id="chat-messages"></div>
+            <input type="text" id="chat-input" placeholder="Γράψε μήνυμα...">
+            <button onclick="sendMessage()">Αποστολή</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
